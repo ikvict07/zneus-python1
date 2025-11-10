@@ -26,3 +26,13 @@
 - Small model parameters tuning
 - Documenting
 - Done
+
+![final_project_report.png](final_project_report.png)
+
+![final_results.png](final_results.png)
+
+![models_comparison.png](models_comparison.png)
+
+![shap_summary_bar.png](shap_summary_bar.png)
+
+![shap_summary_beeswarm.png](shap_summary_beeswarm.png)
